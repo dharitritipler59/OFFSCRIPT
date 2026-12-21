@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-offwhite: #F5F4EF;
+  --color-pitch: #0A0A0A;
+  --color-smoke: #171717;
+  --color-vermilion: #C93218;
+  --color-volt: #D4FF33;
+  --color-lilac: #E4B8FF;
+  --color-cobalt: #1D3FD6;
+  --color-ash: #C2C0B8;
+  --color-slate: #454440;
+
+  --font-exp: "Syne", sans-serif;
+  --font-impact: "Archivo Black", sans-serif;
+  --font-grotesk: "Space Grotesk", sans-serif;
+  --font-mono-exp: "Space Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #F5F4EF;
+    color: #0A0A0A;
+    font-family: "Space Grotesk", sans-serif;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #D4FF33;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

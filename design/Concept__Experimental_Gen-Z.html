@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE EDIT — Experimental Gen-Z Publication</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'offwhite': '#F5F4EF',
+            'pitch': '#0A0A0A',
+            'smoke': '#171717',
+            'vermilion': '#C93218',
+            'volt': '#D4FF33',
+            'lilac': '#E4B8FF',
+            'cobalt': '#1D3FD6',
+            'ash': '#C2C0B8',
+            'slate': '#454440',
+          },
+          fontFamily: {
+            'exp': ['"Syne"', 'sans-serif'],
+            'impact': ['"Archivo Black"', 'sans-serif'],
+            'grotesk': ['"Space Grotesk"', 'sans-serif'],
+            'mono-exp': ['"Space Mono"', 'monospace'],
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Archivo+Black&amp;family=Space+Grotesk:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-offwhite text-pitch font-grotesk antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Cyber-Lilac Experimental Top Bar -->
+    <header class="sticky top-0 z-40 bg-lilac text-pitch border-b-4 border-pitch">
+      <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+        <a href="#home" class="font-exp text-3xl font-extrabold uppercase tracking-tighter text-pitch">THE EDIT</a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-5 font-mono-exp text-xs font-bold uppercase tracking-wider">
+          <a href="#home" class="bg-pitch text-volt px-2.5 py-1">Home</a>
+          <a href="#fashion-trends" class="hover:underline">Fashion</a>
+          <a href="#editors-picks" class="hover:underline">Beauty</a>
+          <a href="#trending" class="hover:underline">Culture</a>
+          <a href="#people" class="hover:underline">People</a>
+          <a href="#about" class="hover:underline">About</a>
+        </nav>
+
+        <button id="search-btn" type="button" aria-label="Search" class="w-9 h-9 bg-pitch text-volt flex items-center justify-center hover:bg-vermilion hover:text-offwhite transition-colors">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">search</span>
+        </button>
+      </div>
+      <div id="search-bar" hidden class="border-t-2 border-pitch bg-pitch text-offwhite px-6 py-3">
+        <div class="max-w-xl mx-auto flex gap-3">
+          <input type="search" placeholder="[ SEARCH UNDERGROUND ARCHIVE ]" class="flex-1 bg-smoke border-2 border-volt text-offwhite font-mono-exp text-xs px-3 py-2 focus:ring-0">
+          <button type="button" class="px-5 py-2 bg-volt text-pitch font-mono-exp text-xs font-bold uppercase">Go</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Section 1: Vermilion Stage + Giant Layered Type + Cutout Photo Collage -->
+      <section id="home" class="bg-vermilion text-offwhite border-b-4 border-pitch py-12 lg:py-16">
+        <div class="max-w-7xl mx-auto px-6">
+          <!-- Oversized Background-Style Display Word -->
+          <div class="font-impact text-4xl sm:text-7xl md:text-8xl uppercase tracking-tighter text-pitch leading-none mb-6">
+            INDIVIDUAL // 014
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <!-- Left Overlapping Collage Stack -->
+            <div class="lg:col-span-6 grid grid-cols-12 gap-4 items-center">
+              <div class="col-span-7 border-4 border-pitch bg-volt p-1.5 -rotate-2">
+                <div class="aspect-[3/4] overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGYBIUNwVIC2D8VDVd42ALu5vVMPy66--vFVKD5wLWYzN1e6tBlT5B6WvThArXsjyykN_YkxSNjjvI328J59w8ddMuQhhaott_aEYZ7hrO71lIydU-CChDgOQDZUpl3FGwIt9NfJhZYXJ3q8uTb-xObQCL0Bzmj4TqMvm-W9RCdWL_OKkS4CpzXdJnNH7jJBUO4X4X6AU0JSK5Jw9GRsFoZXwQliTdAPbj2en2PlB1yyMeWDlHOg" alt="Gen-Z streetwear editorial portrait" class="w-full h-full object-cover" data-stitch-original-src="3d9671f4b75ffd8c===../../images/v2_genz_hero.jpg">
+                </div>
+              </div>
+              <div class="col-span-6 -ml-10 z-10 flex flex-col gap-3">
+                <span class="bg-volt text-pitch border-2 border-pitch font-mono-exp text-xs font-bold uppercase px-3 py-1 self-start rotate-3">
+                  NO RULES // GEN-Z
+                </span>
+                <div class="border-4 border-pitch bg-lilac p-1.5 rotate-2">
+                  <div class="aspect-[3/4] overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCeapSCU1oNcZLomGKEgcu8bE3BSxtrDK29rB2zyyc7O7gpoxOM_kfNEXYf4-4uU5tnY2pBOCsCGTPK87gLYz7-SMK8919Ob9kp9v8ZSf9_Yj4AKAOmS8O8_phbB4G4BgbTiEA94zTWgx7n64rM69IL9sGfRF9Gb-M4CSTFXeFkJlRcVV2RqPTBG1rmCgNlkUhaOjKNl_3LQe0BkG9qH4UaavA5PxWCTSKdKSSUBmztfrdWCT32F2qa01o" alt="Experimental youth culture portrait" class="w-full h-full object-cover" data-stitch-original-src="fb3dd454d6133643===../../images/v2_genz_collage.jpg">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Editorial Statement + Sticker CTA -->
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <span class="font-mono-exp text-xs font-bold uppercase bg-pitch text-volt px-3 py-1 self-start">
+                [ UNDERGROUND FASHION ZINE ]
+              </span>
+
+              <h1 class="font-exp text-5xl md:text-6xl font-extrabold leading-none tracking-tight text-offwhite text-balance">
+                Fashion is more than what you wear.
+              </h1>
+
+              <p class="text-base md:text-lg text-offwhite leading-relaxed max-w-lg text-pretty">
+                Cutouts, raw flash photography, and anti-algorithmic style—documenting the next wave of underground designers and youth culture.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#trending" class="inline-flex items-center gap-3 px-7 py-4 bg-offwhite text-pitch border-4 border-pitch font-impact text-sm uppercase tracking-wider hover:bg-volt transition-colors">
+                  <span>Explore Stories</span>
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#editors-picks" class="px-5 py-3 bg-pitch text-offwhite border-2 border-offwhite font-mono-exp text-xs uppercase hover:bg-volt hover:text-pitch transition-colors">
+                  Featured: System Error
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Asymmetrical Collage Grid for Trending Stories (No Symmetrical 4-Col!) -->
+      <section id="trending" class="max-w-7xl mx-auto px-6 py-16 border-b-4 border-pitch">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-12">
+          <h2 class="font-exp text-3xl sm:text-5xl md:text-6xl font-extrabold uppercase tracking-tight leading-none">
+            Trending Stories
+          </h2>
+          <span class="bg-cobalt text-offwhite font-mono-exp text-xs font-bold uppercase px-4 py-2 -rotate-2 border-2 border-pitch">
+            4 RAW COLLAGES
+          </span>
+        </div>
+
+        <!-- Asymmetric 12-Col Collage Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Story 1: Wide Horizontal Feature (7 cols) -->
+          <article class="lg:col-span-7 border-4 border-pitch bg-volt p-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+            <div class="sm:col-span-6 aspect-[3/4] overflow-hidden border-2 border-pitch">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZD1MTVPXLK2WCxRgHnHAdQfO10siGZ58H2T9i3wa_sFR-2p8F0I0EVN3-cCek_SsvR340zKMLur9k2RJ5B_Q2zdU73yvY5MdYmhgszKFKBtCSbQdusuwHnkI1z7kdu6y6kyU-7D8zTdkHaJ9njz141zHFMgCXTQ0Cbp1I6KQK7pXITUc7-8iRoxywIiQcoqyB90UYrPBi6bIHheLM-vwxS9L1cZAsFcfBXEH_0DXoPUUxawrnlAcMwAEwK0NtpHf6" alt="The New Rules of Personal Style" class="w-full h-full object-cover" data-stitch-original-src="d4702021af5e819a===../../images/trending_personal_style.jpg">
+            </div>
+            <div class="sm:col-span-6 flex flex-col gap-3">
+              <span class="bg-pitch text-volt font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start">Fashion</span>
+              <h3 class="font-exp text-3xl font-extrabold leading-none text-pitch">The New Rules of Personal Style</h3>
+              <p class="text-sm text-pitch leading-relaxed">Thrifting archival tailoring and clashing textures—instinct over algorithms.</p>
+            </div>
+          </article>
+
+          <!-- Story 2: Offset Sticker Card (5 cols) -->
+          <article class="lg:col-span-5 border-4 border-pitch bg-offwhite p-5 flex flex-col gap-4 lg:mt-10">
+            <div class="flex items-center justify-between">
+              <span class="bg-vermilion text-offwhite font-mono-exp text-xs font-bold uppercase px-2.5 py-1">Culture</span>
+              <span class="font-mono-exp text-xs text-slate">[ 02 // ZINE ]</span>
+            </div>
+            <div class="aspect-[4/3] overflow-hidden border-2 border-pitch">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoS29aUA2H2ZlNJFhyt8mXwNfGCZB5xmCRqoL5GcmeZCuu9iCupoOmTPQ3eIWSAjmpSsPUGYzsOeEf8G3aQcKkdbMcBavnA7nt6_qyZx6vaz-dxZnYiiI0SQgXYDcVWEwSbwf9_gdKQbLkiBbEXl7zlPqJnK2aQuJIPNdQ6Xc48g1RN0ORYAhhZKkzmULWKAw5CirhyT2bLa0UJP9HrseXlfHM4PA0D-ON-L5RhjUgZvLqZOl_3mlWVGqva_yPMF-S" alt="Why Fashion Is Falling in Love With Individuality" class="w-full h-full object-cover" data-stitch-original-src="cbc9f282a21b577f===../../images/trending_individuality.jpg">
+            </div>
+            <h3 class="font-exp text-2xl font-extrabold leading-tight">Why Fashion Is Falling in Love With Individuality</h3>
+            <p class="text-sm text-slate">Rejecting micro-trend uniformity for unrepeatable DIY identity.</p>
+          </article>
+
+          <!-- Story 3: Cobalt Cutout Block (5 cols) -->
+          <article class="lg:col-span-5 bg-cobalt text-offwhite border-4 border-pitch p-5 flex flex-col gap-4">
+            <div class="aspect-[4/3] overflow-hidden border-2 border-offwhite -rotate-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2hF_Q0dRMYcmCQY5HYsse_PFJWNNyoqtHSarLyCT4kTUwbqpDdL4hk-k4swVHGlpXpU5vwrWMtH1_G-kuBa8dFy8HHDGrdH-CLWzk1JUosugQ431cQ3bfjNX2nzyQ5KTUryWhkss7Xqkm3MCq3duBJ3jUT2bqTv27U6-IT9uOmxXV-Ux5rmtmPLTNfC08UcK-peWZl0YBgxxvn3izGw13f3TTH6CKYTa7SY6JeEvcVskUTZ2wh0zhsWlSyZ389LJoLLC_bQ" alt="The Return of Statement Dressing" class="w-full h-full object-cover" data-stitch-original-src="04b19a99e663fe99===../../images/trending_statement_dressing.jpg">
+            </div>
+            <span class="bg-volt text-pitch font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start">Trends</span>
+            <h3 class="font-exp text-2xl font-extrabold leading-tight">The Return of Statement Dressing</h3>
+            <p class="text-sm text-offwhite">Oversized outerwear, loud proportions, and fearless flash-lit color.</p>
+          </article>
+
+          <!-- Story 4: Lilac Collage Block (7 cols) -->
+          <article class="lg:col-span-7 bg-lilac text-pitch border-4 border-pitch p-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+            <div class="sm:col-span-7 flex flex-col gap-3">
+              <span class="bg-pitch text-offwhite font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start">Designers</span>
+              <h3 class="font-exp text-3xl font-extrabold leading-none">Inside the Next Generation of Designers</h3>
+              <p class="text-sm text-pitch leading-relaxed">Bedroom studios and warehouse collectives rewriting the fashion calendar.</p>
+            </div>
+            <div class="sm:col-span-5 aspect-[3/4] overflow-hidden border-2 border-pitch rotate-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdZZwL2mAROxAzWBFaZ3Bc1I8kvaH43TrEudLQ-Pnksnh0zxeJ0PbfpNk9yBlYVNVhsixJsZu9FvC07RuiIhRH-z1MN3FeE_oVAx2u4ECJulOuccBppwZUwEB2DZfS8gbuvIFEqI7zx_bX7DA0uLlhix43n0Jf7ILYPzDu--_Ihg2VboQZp3yUhZIyL2IVRA5iY2GVFB09dBg6u9SwpcMt06FyTvNdmVorVL9Scj6CpGNH-SERqw-1ziGn7oseNn9TxMIoYw" alt="Inside the Next Generation of Designers" class="w-full h-full object-cover" data-stitch-original-src="a723c40c142094cd===../../images/trending_next_gen_designers.jpg">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Brutalist Dark "CULT.MAGAZINE" Style Editor's Picks -->
+      <section id="editors-picks" class="bg-pitch text-offwhite py-16 border-b-4 border-volt">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- Main Motion-Blur Spread (8 cols) -->
+            <div class="lg:col-span-8 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <h2 class="font-impact text-3xl sm:text-5xl md:text-7xl uppercase italic tracking-tight text-offwhite leading-none">
+                  EDITOR&#39;S PICKS
+                </h2>
+                <span class="font-mono-exp text-xs text-volt border border-volt px-3 py-1">[ STORIES FROM THE UNDERGROUND ]</span>
+              </div>
+
+              <div class="border-2 border-offwhite overflow-hidden aspect-[16/9]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6aIbCgBSZOPYqo5xdEMTEdVJmIfrGcH5IQwYEjnPuqN4mTXuR8dOoWonjoIZHCZrPxmEJZgLh6Z3x5E9Klxiw7JZy-1ksT-KH2hOlyqQbHCHVyOBmHtNI4qPAZyzfQ854awgeSPHqgFQ3liK0zebcuXKSuUaOA62uKgcCwMldh77ASUr6Zf2x9UoQMXroB6Xny423kBDyqzi6jlEZYlIcupkui-y8rHyvnY6fuA7AaxjDJldVtD2amw" alt="Kinetic monochrome runway motion blur" class="w-full h-full object-cover" data-stitch-original-src="a96181e2ab31c95e===../../images/v2_genz_motion.jpg">
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <h3 class="md:col-span-7 font-exp text-3xl font-extrabold text-volt leading-tight">
+                  Afterlight: 48 Hours Inside the Warehouse Runway Underground
+                </h3>
+                <p class="md:col-span-5 text-sm text-ash leading-relaxed">
+                  No velvet ropes, no seating charts—just strobe lights, concrete floors, and kinetic silhouettes.
+                </p>
+              </div>
+            </div>
+
+            <!-- Asymmetric Side Rail (4 cols) -->
+            <aside class="lg:col-span-4 border-2 border-volt bg-smoke p-5 flex flex-col gap-4">
+              <span class="bg-vermilion text-offwhite font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start">
+                SYSTEM ERROR // BEAUTY
+              </span>
+              <div class="aspect-[3/4] overflow-hidden border-2 border-offwhite">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwjC3kyiUulpo9kMLP4LzMGwIbmU4vu9ilN2W6XmnQhqFM6FXjS3PUOdh_B9dv28VYvktvjFw1_SqjMvjVzcQlM5PXTRo5RG50MrRBt8Bzss8jiQR2xY4FqoiuGsuzdH89X7w64XpuoQDGqedFssVBYNH8oRlgEPfQcISxkkLctzmncT86FHDExmHvy4efuMF7roUI80ly0j4b8iJ2cvPWjr6Y3HUUNd5Jlr2U-NrGraxMC1f8f8mnXeN4DQbUf-Y" alt="Editorial beauty close-up" class="w-full h-full object-cover" data-stitch-original-src="24cb9d39bbfc8793===../../images/editors_pick_portrait.jpg">
+              </div>
+              <h3 class="font-exp text-2xl font-extrabold text-offwhite">Raw Skin &amp; Chrome Liner</h3>
+              <p class="text-xs text-ash leading-relaxed">How Gen-Z makeup artists are turning imperfection into high-voltage editorial art.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Acid Volt Collage Band for Fashion & Trends -->
+      <section id="fashion-trends" class="bg-volt text-pitch py-16 border-b-4 border-pitch">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 relative">
+              <span class="bg-cobalt text-offwhite font-mono-exp text-xs font-bold uppercase px-3 py-1 inline-block mb-4 -rotate-2 border-2 border-pitch">
+                [ STREET COLLAGE ]
+              </span>
+              <h2 class="font-impact text-5xl md:text-6xl uppercase leading-none mb-6">Fashion &amp; Trends</h2>
+              <div class="border-4 border-pitch bg-vermilion p-2 rotate-1">
+                <div class="aspect-[4/3] overflow-hidden border-2 border-pitch">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_AR0NLjP2kDZGMcREX18W3eRW1xLxTTYC4NceEWLKRoR01D6KB7G_poGfkkcQGJKLyzcr2X92fVDYZCo6blbO1VOak_qtpiD_tQqpbpzCoOM69-D4giARtgTJ2MGO0seigVYzUz6Gvvciw05nRILwjZfGIhisKBTzahayZjYxtoUtbxeLEqV_ESMEX--imO6F4Lkq52-VEr4qcKWa8b1wOTTEZUpSaJ7R9xnJq7gWPSjMqu9HuADdXEvra2ar9NI" alt="Experimental street style collage" class="w-full h-full object-cover" data-stitch-original-src="614967620144bbfe===../../images/fashion_trends_street.jpg">
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="bg-offwhite border-4 border-pitch p-5 -rotate-1">
+                <span class="bg-pitch text-volt font-mono-exp text-xs font-bold uppercase px-2 py-0.5">Seasonal Trends</span>
+                <h3 class="font-exp text-xl font-extrabold mt-3">Acid Volt &amp; Vermilion Clash</h3>
+                <p class="text-xs text-slate mt-1">Hyper-saturated color blocking replaces quiet beige.</p>
+              </div>
+              <div class="bg-lilac border-4 border-pitch p-5 rotate-1">
+                <span class="bg-pitch text-offwhite font-mono-exp text-xs font-bold uppercase px-2 py-0.5">Street Style</span>
+                <h3 class="font-exp text-xl font-extrabold mt-3">Seoul &amp; London Nightwear</h3>
+                <p class="text-xs text-pitch mt-1">Track jackets, metallic cargos, and DIY patches.</p>
+              </div>
+              <div class="bg-offwhite border-4 border-pitch p-5 rotate-1">
+                <span class="bg-vermilion text-offwhite font-mono-exp text-xs font-bold uppercase px-2 py-0.5">Designer Interviews</span>
+                <h3 class="font-exp text-xl font-extrabold mt-3">Studio Kinto: Zero Rules</h3>
+                <p class="text-xs text-slate mt-1">&#34;We cut patterns to move with basslines, not mannequins.&#34;</p>
+              </div>
+              <div class="bg-cobalt text-offwhite border-4 border-pitch p-5 -rotate-1">
+                <span class="bg-volt text-pitch font-mono-exp text-xs font-bold uppercase px-2 py-0.5">Styling Guides</span>
+                <h3 class="font-exp text-xl font-extrabold mt-3">How to Layer Like a Collage</h3>
+                <p class="text-xs text-offwhite mt-1">Mixing mesh, leather, and oversized graphic knits.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Staggered Cutout Portraits — People Behind Fashion -->
+      <section id="people" class="max-w-7xl mx-auto px-6 py-16 border-b-4 border-pitch">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-12">
+          <h2 class="font-exp text-5xl md:text-6xl font-extrabold uppercase leading-none">People Behind Fashion</h2>
+          <span class="font-mono-exp text-xs uppercase bg-lilac border-2 border-pitch px-3 py-1 font-bold">CREATIVE ROLL CALL</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+          <article class="border-4 border-vermilion bg-offwhite p-4 flex flex-col gap-3">
+            <div class="aspect-[3/4] overflow-hidden border-2 border-pitch">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpYKxfH8OLwm3sGsScEdCrYjltKH7GT_-VgascjfU72fnEvLj9Vd1zR2hc6Q0YAmHb6pHaCEr7TkxEDNsk-52r0VaIVVGbNEBszB2Lw6VKxM_QRJyBG8mGpGWSBN0sEziNh_WQaNelKqNb-pmTPgt_NC2PhEUneTV-KAd9dPRtT7szDzJJVVeBtpVREWVT3J2rZycFqct3bVMnT4QKpcD5j0LgurpY9G2FMBBXewwseOQdbUHRuMM_7zY" alt="Sora Takahashi" class="w-full h-full object-cover" data-stitch-original-src="db233d25d600daad===../../images/people_designer.jpg">
+            </div>
+            <span class="bg-vermilion text-offwhite font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start -mt-7 z-10 border-2 border-pitch">Designer // Tokyo</span>
+            <h3 class="font-exp text-2xl font-extrabold">Sora Takahashi</h3>
+            <p class="text-xs text-slate leading-relaxed">&#34;Clothes should feel like an extension of your posture.&#34;</p>
+          </article>
+
+          <article class="border-4 border-cobalt bg-offwhite p-4 flex flex-col gap-3 md:mt-10">
+            <div class="aspect-[3/4] overflow-hidden border-2 border-pitch">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMJAo0qbA8tDRKWEZ-HxHrk7FlWNULlQx2Wc0_1DjMbwMcHriCH9eJ8Elko6FT-PTw5OMulaWBvXhw1sSomQzG-Kw3U0AMCsnOt7CKjybF2DD5GmAO6jYxOl667oHjYE3AHIa3ZHWKuIcEn6dujhcV_ls6klxj7MXyFDJDIp3rXbdz1lxE_Mfr49ZZWMnsmNN0XUb2Bd0W0afH4-FgFpiBUsCR8zDoj5de_pr5e6OpTfc2erCvV2QFdvHe29GT" alt="Camille Laurent" class="w-full h-full object-cover" data-stitch-original-src="5e2d3655732b17fa===../../images/people_photographer.jpg">
+            </div>
+            <span class="bg-cobalt text-offwhite font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start -mt-7 z-10 border-2 border-pitch">Photographer // Paris</span>
+            <h3 class="font-exp text-2xl font-extrabold">Camille Laurent</h3>
+            <p class="text-xs text-slate leading-relaxed">&#34;Medium-format film forces everyone on set to slow down.&#34;</p>
+          </article>
+
+          <article class="border-4 border-pitch bg-volt p-4 flex flex-col gap-3">
+            <div class="aspect-[3/4] overflow-hidden border-2 border-pitch">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGkT6GmwnluwhLJrpzkuyPCZAixCjdp9tlw5JhdRTEUn-2t_O-F4oNHRmHGt8yHdBeLoHCLdr7RWnnU4F4LaOPdkuPm0sQQsabtbY8FXtXFMog8hlREqhxdkzmOzsF9IIFrjlO1IUqAmarDxJSJ-xjcc7CS9rn6bk0qtB90Ev6_Lpvo7Cwvw-sMnTm9EjIf_T3ln1hLTyCGv75ZvmrdRlFM-LgGptaOZW-o0kjN8wNRMJobKQxdA" alt="Zuri Mensah" class="w-full h-full object-cover" data-stitch-original-src="8cc9263d25b0c41e===../../images/people_model.jpg">
+            </div>
+            <span class="bg-pitch text-volt font-mono-exp text-xs font-bold uppercase px-2.5 py-1 self-start -mt-7 z-10">Creative Dir. // London</span>
+            <h3 class="font-exp text-2xl font-extrabold text-pitch">Zuri Mensah</h3>
+            <p class="text-xs text-pitch leading-relaxed">&#34;We want texture, real casting, and images that feel lived-in.&#34;</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 6: Electric Cobalt Newsletter -->
+      <section class="bg-cobalt text-offwhite py-16 border-b-4 border-pitch">
+        <div class="max-w-3xl mx-auto px-6 text-center flex flex-col items-center gap-6">
+          <span class="bg-volt text-pitch border-2 border-pitch font-mono-exp text-xs font-bold uppercase px-4 py-1 -rotate-2">SUNDAY ZINE DROP</span>
+          <h2 class="font-exp text-4xl md:text-6xl font-extrabold uppercase leading-none text-balance">A little fashion in your inbox.</h2>
+          <p class="text-base text-offwhite max-w-lg">Five unfiltered stories every week—underground runways, visual collages, and youth culture.</p>
+          <form class="w-full max-w-md flex flex-col sm:flex-row gap-2">
+            <input type="email" required placeholder="YOUR@EMAIL.COM" class="flex-1 bg-offwhite text-pitch border-4 border-pitch px-4 py-3 font-mono-exp text-xs focus:ring-0">
+            <button type="submit" class="px-6 py-3 bg-volt text-pitch border-4 border-pitch font-impact uppercase text-sm hover:bg-lilac transition-colors">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Underground Colophon Footer -->
+    <footer id="about" class="bg-pitch text-offwhite py-14">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-smoke">
+        <div class="md:col-span-5">
+          <span class="font-exp text-3xl font-extrabold text-volt uppercase">THE EDIT</span>
+          <p class="text-sm text-ash mt-3 max-w-sm">Experimental digital fashion &amp; youth culture publication for Gen-Z creatives.</p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2 font-mono-exp text-xs uppercase">
+          <span class="text-volt font-bold mb-1">Sections</span>
+          <a href="#fashion-trends">Fashion</a>
+          <a href="#editors-picks">Beauty</a>
+          <a href="#trending">Culture</a>
+          <a href="#people">People</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-2 font-mono-exp text-xs uppercase">
+          <span class="text-volt font-bold mb-1">Connect</span>
+          <a href="https://instagram.com">Instagram // @theeditmag</a>
+          <a href="https://pinterest.com">Pinterest // @theeditarchive</a>
+          <span class="text-ash lowercase pt-2">editorial@theeditmagazine.com</span>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-wrap justify-between gap-2 font-mono-exp text-xs text-ash uppercase">
+        <span>© 2026 THE EDIT // EXPERIMENTAL PRESS</span>
+        <span>ANTI-CORPORATE FASHION MEDIA</span>
+      </div>
+    </footer>
+  </div>
+  <script>
+    (function(){
+      var b = document.getElementById('search-btn'), s = document.getElementById('search-bar');
+      if (b && s) b.addEventListener('click', function(){ s.toggleAttribute('hidden'); });
+    })();
+  </script>
+
+
+</body></html>
