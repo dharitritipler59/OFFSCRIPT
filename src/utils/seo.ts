@@ -1,3 +1,5 @@
+export const SITE_URL = 'https://offscript-vercel.app';
+
 export interface SeoMeta {
   title: string;
   description: string;
@@ -40,7 +42,7 @@ function upsertJsonLd(data: Record<string, unknown>) {
 }
 
 export function applySeoMeta(meta: SeoMeta) {
-  const origin = window.location.origin;
+  const origin = SITE_URL;
   const canonicalUrl = `${origin}${meta.path}`;
   const ogType = meta.type ?? 'website';
 

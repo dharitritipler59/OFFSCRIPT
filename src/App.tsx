@@ -15,7 +15,7 @@ import { StoryPage } from './components/StoryPage';
 import { PersonPage } from './components/PersonPage';
 import { NotFoundPage } from './components/NotFoundPage';
 import { NewsletterSection } from './components/NewsletterSection';
-import { applySeoMeta, HOME_SEO, NOT_FOUND_SEO } from './utils/seo';
+import { applySeoMeta, HOME_SEO, NOT_FOUND_SEO, SITE_URL } from './utils/seo';
 
 const SAVED_STORAGE_KEY = 'the_edit_saved_stories';
 const SECTION_IDS = ['home', 'trending', 'editors-picks', 'fashion-trends', 'people', 'about'];
@@ -146,7 +146,7 @@ export default function App() {
 
   // Dynamic per-page SEO title, meta description, OpenGraph, canonical URL, and JSON-LD
   useEffect(() => {
-    const origin = window.location.origin;
+    const origin = SITE_URL;
 
     if (route.type === 'home') {
       applySeoMeta({

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, Check, Share2 } from 'lucide-react';
 import type { Story } from '../data/content';
 import { ZineImage } from './ZineImage';
+import { SITE_URL } from '../utils/seo';
 
 interface StoryPageProps {
   story: Story;
@@ -60,7 +61,7 @@ export function StoryPage({
   };
 
   const handleShare = async () => {
-    const shareUrl = `${window.location.origin}/stories/${story.id}`;
+    const shareUrl = `${SITE_URL}/stories/${story.id}`;
     try {
       await navigator.clipboard.writeText(shareUrl);
     } catch {
