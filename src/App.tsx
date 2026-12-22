@@ -348,8 +348,8 @@ export default function App() {
           className="bg-vermilion text-offwhite border-b-4 border-pitch py-12 lg:py-16"
         >
           <div className="max-w-7xl mx-auto px-6">
-            <div className="font-exp text-[24px] font-bold not-italic leading-[25px] text-[#ffffff] border-0 border-[#000000] uppercase tracking-tighter mb-8 text-center text-balance">
-              REWRITE THE RULES OF FASHION.
+            <div className="font-exp text-[26px] font-extrabold not-italic leading-[29.5px] text-[#ffffff] border-0 border-[#000000] tracking-tighter mb-8 text-center text-balance">
+              Rewrite the rules of fashion.
             </div>
 
             <div className="flex flex-col items-center gap-10">
