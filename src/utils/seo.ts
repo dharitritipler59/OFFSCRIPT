@@ -53,7 +53,7 @@ export function applySeoMeta(meta: SeoMeta) {
   upsertMeta('meta[property="og:description"]', 'property', 'og:description', meta.description);
   upsertMeta('meta[property="og:type"]', 'property', 'og:type', ogType);
   upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
-  upsertMeta('meta[property="og:site_name"]', 'property', 'og:site_name', 'OFFSCRIPT');
+  upsertMeta('meta[property="og:site_name"]', 'property', 'og:site_name', 'CTRL+STYLE');
   upsertMeta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');
   upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', meta.title);
   upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', meta.description);
@@ -72,18 +72,18 @@ export function applySeoMeta(meta: SeoMeta) {
 }
 
 export const HOME_SEO: SeoMeta = {
-  title: 'OFFSCRIPT — Experimental Gen-Z Fashion & Culture Zine',
+  title: 'CTRL+STYLE — Experimental Gen-Z Fashion & Culture Zine',
   description:
-    'Explore raw flash photography, anti-algorithmic style guides, warehouse runways, and underground Gen-Z designers on OFFSCRIPT. Read Issue 014 now.',
+    'Explore raw flash photography, anti-algorithmic style guides, warehouse runways, and underground Gen-Z designers on CTRL+STYLE. Read Issue 014 now.',
   path: '/',
   type: 'website',
   image: '/src/assets/images/hero_streetwear_portrait_1797833079024.jpg',
 };
 
 export const NOT_FOUND_SEO: SeoMeta = {
-  title: 'Page Not Found | OFFSCRIPT Magazine',
+  title: 'Page Not Found | CTRL+STYLE Magazine',
   description:
-    'This page is not in the OFFSCRIPT archive. Return to the homepage to explore fashion stories, beauty features, and designer Q&As.',
+    'This page is not in the CTRL+STYLE archive. Return to the homepage to explore fashion stories, beauty features, and designer Q&As.',
   path: '/404',
   type: 'website',
 };

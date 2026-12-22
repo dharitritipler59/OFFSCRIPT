@@ -253,7 +253,7 @@ export function StoryPage({
       <section className="max-w-7xl mx-auto px-6 py-16 border-b-4 border-pitch">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <h2 className="font-exp text-3xl sm:text-4xl font-extrabold uppercase leading-none">
-            More From OFFSCRIPT
+            More From CTRL+STYLE
           </h2>
           <a
             href="/"

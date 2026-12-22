@@ -154,7 +154,7 @@ export default function App() {
         jsonLd: {
           '@context': 'https://schema.org',
           '@type': 'WebSite',
-          name: 'OFFSCRIPT',
+          name: 'CTRL+STYLE',
           url: `${origin}/`,
           description: HOME_SEO.description,
         },
@@ -181,7 +181,7 @@ export default function App() {
           },
           publisher: {
             '@type': 'Organization',
-            name: 'OFFSCRIPT',
+            name: 'CTRL+STYLE',
           },
           mainEntityOfPage: `${origin}/stories/${currentStory.id}`,
           ...(imageUrl ? { image: imageUrl } : {}),
@@ -348,14 +348,14 @@ export default function App() {
           className="bg-vermilion text-offwhite border-b-4 border-pitch py-12 lg:py-16"
         >
           <div className="max-w-7xl mx-auto px-6">
-            <div className="font-impact text-3xl sm:text-6xl md:text-7xl lg:text-8xl uppercase tracking-tighter text-pitch leading-none mb-6 text-balance">
-              STYLE WITHOUT PERMISSION.
+            <div className="font-exp text-[24px] font-bold not-italic leading-[25px] text-[#ffffff] border-0 border-[#000000] uppercase tracking-tighter mb-8 text-center text-balance">
+              REWRITE THE RULES OF FASHION.
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              {/* Left Overlapping Collage Stack */}
-              <div className="lg:col-span-6 grid grid-cols-12 gap-4 items-center">
-                <div className="col-span-7 border-4 border-pitch bg-volt p-1.5 -rotate-2 transition-transform duration-200 hover:rotate-0">
+            <div className="flex flex-col items-center gap-10">
+              {/* Centered Overlapping Collage Stack */}
+              <div className="w-full max-w-2xl mx-auto flex items-center justify-center">
+                <div className="w-[54%] sm:w-[48%] border-4 border-pitch bg-volt p-1.5 -rotate-2 transition-transform duration-200 hover:rotate-0 shrink-0">
                   <div className="aspect-[3/4] overflow-hidden bg-pitch">
                     <ZineImage
                       src={HERO_MEDIA.primary.src}
@@ -365,7 +365,7 @@ export default function App() {
                     />
                   </div>
                 </div>
-                <div className="col-span-6 -ml-10 z-10 flex flex-col gap-3">
+                <div className="w-[50%] sm:w-[44%] -ml-10 sm:-ml-12 z-10 flex flex-col gap-3 shrink-0">
                   <span className="bg-volt text-pitch border-2 border-pitch font-mono-exp text-xs font-bold uppercase px-3 py-1 self-start rotate-3">
                     NO RULES // GEN-Z
                   </span>
@@ -382,22 +382,22 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Right Editorial Statement + Sticker CTA */}
-              <div className="lg:col-span-6 flex flex-col gap-6">
-                <span className="font-mono-exp text-xs font-bold uppercase bg-pitch text-volt px-3 py-1 self-start">
+              {/* Centered Editorial Statement + Sticker CTA */}
+              <div className="flex flex-col items-center text-center gap-6 max-w-2xl mx-auto">
+                <span className="font-mono-exp text-xs font-bold uppercase bg-pitch text-volt px-3 py-1">
                   [ UNDERGROUND FASHION ZINE ]
                 </span>
 
-                <h1 className="font-exp text-5xl md:text-6xl font-extrabold leading-none tracking-tight text-offwhite text-balance">
+                <h1 className="font-exp text-4xl sm:text-5xl md:text-6xl font-extrabold leading-none tracking-tight text-offwhite text-balance">
                   Fashion is more than what you wear.
                 </h1>
 
-                <p className="text-base md:text-lg text-offwhite leading-relaxed max-w-lg text-pretty">
+                <p className="text-base md:text-lg text-offwhite leading-relaxed max-w-xl text-pretty">
                   Cutouts, raw flash photography, and anti-algorithmic style—documenting the next
                   wave of underground designers and youth culture.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-4 pt-2">
+                <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
                   <a
                     href="#trending"
                     className="inline-flex items-center gap-3 px-7 py-4 bg-offwhite text-pitch border-4 border-pitch font-impact text-sm uppercase tracking-wider hover:bg-volt transition-colors whitespace-nowrap shrink-0"
@@ -933,7 +933,7 @@ export default function App() {
               onClick={(e) => handleLinkClick(e, '/')}
               className="font-exp text-3xl font-extrabold text-volt uppercase"
             >
-              OFFSCRIPT
+              CTRL+STYLE
             </a>
             <p className="text-sm text-ash mt-3 max-w-sm">
               Experimental digital fashion &amp; youth culture publication for Gen-Z creatives.
@@ -997,7 +997,7 @@ export default function App() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-6 pt-6 flex flex-wrap justify-between gap-2 font-mono-exp text-xs text-ash uppercase">
-          <span>© 2026 OFFSCRIPT // EXPERIMENTAL PRESS</span>
+          <span>© 2026 CTRL+STYLE // EXPERIMENTAL PRESS</span>
           <span>ANTI-CORPORATE FASHION MEDIA</span>
         </div>
       </footer>

@@ -102,7 +102,7 @@ export const TRENDING_STORIES: Story[] = [
       'Ignore seasonal color charts; test high-contrast pairings under daylight.',
       'Tailor seams selectively—leave one hem raw to keep the tension.',
     ],
-    seoTitle: 'The New Rules of Personal Style | OFFSCRIPT Fashion',
+    seoTitle: 'The New Rules of Personal Style | CTRL+STYLE Fashion',
     seoDescription:
       'Thrifting archival tailoring and clashing textures over viral trends. Read how instinct-led styling is reshaping personal fashion in Issue 014.',
   },
@@ -129,7 +129,7 @@ export const TRENDING_STORIES: Story[] = [
       'Even legacy houses are scrambling to imitate the texture of real youth culture, staging distressed casting calls and messy backstage films. But genuine individuality rarely comes from a mood board; it happens when you dress for your neighborhood, your friends, and the music echoing down your block.',
     ],
     credits: 'Archival collage & print study, Peckham.',
-    seoTitle: 'Why Fashion Loves Individuality Again | OFFSCRIPT Zine',
+    seoTitle: 'Why Fashion Loves Individuality Again | CTRL+STYLE Zine',
     seoDescription:
       'From DIY patches to mending workshops, discover why young creatives are ditching micro-trend uniformity for unrepeatable personal style today.',
   },
@@ -156,7 +156,7 @@ export const TRENDING_STORIES: Story[] = [
       'Photographed under harsh point-and-shoot flash, these clothes refuse to apologize for taking up room.',
     ],
     credits: 'Night flash editorial poster, Shoreditch & République.',
-    seoTitle: 'The Return of Statement Dressing | OFFSCRIPT Trends',
+    seoTitle: 'The Return of Statement Dressing | CTRL+STYLE Trends',
     seoDescription:
       'Oversized outerwear, electric cobalt, and loud proportions replace quiet minimalism. Explore this season’s bold flash-lit street silhouettes.',
   },
@@ -183,7 +183,7 @@ export const TRENDING_STORIES: Story[] = [
       'The result feels alive—garments built around real bodies in motion, unbothered by legacy retail markups.',
     ],
     credits: 'Studio documentary poster, Autumn/Winter 2026.',
-    seoTitle: 'Inside the Next Generation of Designers | OFFSCRIPT',
+    seoTitle: 'Inside the Next Generation of Designers | CTRL+STYLE',
     seoDescription:
       'Step inside bedroom studios and warehouse collectives rewriting the fashion calendar with twelve-piece drops and independent creative energy.',
   },
@@ -214,7 +214,7 @@ export const EDITORS_PICKS: Story[] = [
       'By sunrise on Sunday, the garment racks were packed back into two cargo vans, leaving behind only chalk lane marks, zine flyers, and the unmistakable sense that fashion’s sharpest energy has moved permanently underground.',
     ],
     credits: 'Motion-blur 120 film & flash rig, Industrial Sector East.',
-    seoTitle: 'Afterlight: Warehouse Runway Underground | OFFSCRIPT',
+    seoTitle: 'Afterlight: Warehouse Runway Underground | CTRL+STYLE',
     seoDescription:
       '48 hours inside a concrete printing plant with strobe lights, no velvet ropes, and kinetic silhouettes. Read our raw underground runway feature.',
   },
@@ -242,7 +242,7 @@ export const EDITORS_PICKS: Story[] = [
       'Try pairing a clean moisturized base with one deliberate metallic flick drawn past the outer crease. Keep the rest bare so the line reads like graphic typography.',
     ],
     credits: 'Close-up flash study, Paris Studio 4.',
-    seoTitle: 'Raw Skin & Chrome Liner: Beauty Feature | OFFSCRIPT',
+    seoTitle: 'Raw Skin & Chrome Liner: Beauty Feature | CTRL+STYLE',
     seoDescription:
       'See how Gen-Z makeup artists celebrate unretouched skin, freckles, and sharp liquid chrome liner as high-voltage editorial beauty art in Paris.',
   },
@@ -269,8 +269,8 @@ export const FASHION_TRENDS_CARDS: Story[] = [
       'Beige fatigue has reached critical mass. Street-cast lookbooks from London to Tokyo are spiking neutral pitch-black bases with jarring hits of acid volt lime, signal vermilion, and electric cobalt.',
       'The easiest way to pull the clash off without looking costume-heavy is the 70/20/10 split: anchor 70% in pitch black or raw off-white, carry 20% in a bold outer shell or wide trouser, and punch the final 10% through socks, sunglasses, or a tilted shoulder bag.',
     ],
-    credits: 'Color-study collage, OFFSCRIPT Desk.',
-    seoTitle: 'Acid Volt & Vermilion Color Blocking | OFFSCRIPT Trends',
+    credits: 'Color-study collage, CTRL+STYLE Desk.',
+    seoTitle: 'Acid Volt & Vermilion Color Blocking | CTRL+STYLE Trends',
     seoDescription:
       'Trade quiet beige for hyper-saturated lime, vermilion, and cobalt. Learn the 70/20/10 outfit split for fearless seasonal color blocking.',
   },
@@ -295,7 +295,7 @@ export const FASHION_TRENDS_CARDS: Story[] = [
       'Functionality is central—zippered gusset pockets, packable hoods, and wipe-clean shells make high-concept style survive a 3 AM walk home.',
     ],
     credits: 'Street dispatch: Seoul / London.',
-    seoTitle: 'Seoul & London Nightwear Street Style | OFFSCRIPT',
+    seoTitle: 'Seoul & London Nightwear Street Style | CTRL+STYLE',
     seoDescription:
       'Track jackets, reflective metallic cargos, and DIY patches collide after dark. Browse late-night street style notes from Seoul and London.',
   },
@@ -320,7 +320,7 @@ export const FASHION_TRENDS_CARDS: Story[] = [
       'Their latest capsule pairs heavyweight raw canvas with electric lilac gussets—built strictly in numbered runs of fifty pieces.',
     ],
     credits: 'Studio Kinto conversation, Osaka / Tokyo.',
-    seoTitle: 'Studio Kinto: Zero Rules Interview | OFFSCRIPT Zine',
+    seoTitle: 'Studio Kinto: Zero Rules Interview | CTRL+STYLE Zine',
     seoDescription:
       'Meet the Osaka trio cutting patterns around basslines instead of mannequins. Read our Q&A on kinetic silhouettes and fifty-piece studio drops.',
   },
@@ -344,8 +344,8 @@ export const FASHION_TRENDS_CARDS: Story[] = [
       'Collage layering breaks the rule that everything has to tuck cleanly. Start with a breathable graphic mesh long-sleeve so prints peek past the cuff. Throw a boxy thrifted tee on top, frame it with a cracked leather vest or oversized knit vest, and finish with a cropped utility shell.',
       'Contrast textures ruthlessly: sheer against heavy, shiny against chalky, crisp tailoring against frayed cotton.',
     ],
-    credits: 'Styling workbook, OFFSCRIPT Studio.',
-    seoTitle: 'How to Layer Like a Collage: Style Guide | OFFSCRIPT',
+    credits: 'Styling workbook, CTRL+STYLE Studio.',
+    seoTitle: 'How to Layer Like a Collage: Style Guide | CTRL+STYLE',
     seoDescription:
       'Mix sheer mesh, cracked leather, and oversized graphic knits with uneven edges. Follow our practical guide to tactile collage outfit layering.',
   },
@@ -387,7 +387,7 @@ export const PEOPLE_PROFILES: PersonProfile[] = [
       },
     ],
     relatedStoryId: 'next-generation-designers',
-    seoTitle: 'Sora Takahashi — Tokyo Fashion Designer | OFFSCRIPT',
+    seoTitle: 'Sora Takahashi — Tokyo Fashion Designer | CTRL+STYLE',
     seoDescription:
       'Meet Tokyo designer Sora Takahashi, deconstructing deadstock suiting in Koenji. Read our Q&A on asymmetric tailoring and movement-first style.',
   },
@@ -420,7 +420,7 @@ export const PEOPLE_PROFILES: PersonProfile[] = [
       },
     ],
     relatedStoryId: 'afterlight-warehouse-runway',
-    seoTitle: 'Camille Laurent — Paris Photographer | OFFSCRIPT',
+    seoTitle: 'Camille Laurent — Paris Photographer | CTRL+STYLE',
     seoDescription:
       'Discover Paris photographer Camille Laurent’s 120mm film work and direct flash portraits. Read her Q&A on slowing down underground runway sets.',
   },
@@ -453,7 +453,7 @@ export const PEOPLE_PROFILES: PersonProfile[] = [
       },
     ],
     relatedStoryId: 'raw-skin-chrome-liner',
-    seoTitle: 'Zuri Mensah — London Creative Director | OFFSCRIPT',
+    seoTitle: 'Zuri Mensah — London Creative Director | CTRL+STYLE',
     seoDescription:
       'Explore London creative director Zuri Mensah’s street casting and zine art direction. Read our Q&A on real texture and independent fashion media.',
   },

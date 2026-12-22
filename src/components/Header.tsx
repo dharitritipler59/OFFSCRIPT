@@ -76,7 +76,7 @@ export function Header({
           onClick={(e) => handleLinkClick(e, '/')}
           className="font-exp text-2xl sm:text-3xl font-extrabold uppercase tracking-tighter text-pitch whitespace-nowrap shrink-0"
         >
-          OFFSCRIPT
+          CTRL+STYLE
         </a>
 
         <nav
